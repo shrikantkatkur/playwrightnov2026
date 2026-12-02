@@ -33,7 +33,7 @@ await page.waitForTimeout(5000);
 
 test.only('test checkbox',async({page})=>{
 await page.goto('https://testautomationpractice.blogspot.com/')
-page.relo
+
 //select a specific checkob and assert
 /*
 const SundayCheckbox:Locator=page.getByLabel('Sunday');

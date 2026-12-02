@@ -1,4 +1,5 @@
 export {}
+/*
 let  uniqueArray = [5, 2, 8, 1, 3];
 let numbers = [...new Set( uniqueArray)];
      for (let i = 0; i<numbers.length; i++) {
@@ -16,11 +17,11 @@ let numbers = [...new Set( uniqueArray)];
     console.log(numbers.pop());//reomves 2nd max number and print it
 
 console.log("-------------------")
-
+*/
 
 export{}
 
-let input:number[]=[11,45,78,44,77,123,-79];
+let input:number[]=[11,45,78,44,1234,77,123,-79];
 let max:number=-Infinity;
 let second:number=-Infinity;
 for(let num of input){

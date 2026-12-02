@@ -10,7 +10,7 @@ for (let i = 0; i < 3; i++) {
 //Promise.all-to Runs multiple async operations together.//newPage[]
   const [newPage] = await Promise.all([
     //waits for newly opened tab/window.
-    context.waitForEvent('page');
+    context.waitForEvent('page'),
     await page.locator('//a[@href="http://www.selenium.dev"]').click()
   ]);
 

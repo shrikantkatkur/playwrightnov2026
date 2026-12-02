@@ -18,4 +18,4 @@ for(let [key,value] of map){
     if(value==maxCount){
   console.log(`Most ocured number is ${key} with ${value} times`);
   }
-}.
+}
